@@ -48,12 +48,23 @@
   "theme": {
     "mode": "system",
     "light": "One Light",
-    "dark": "One Dark",
+    "dark": "One Dark"
   },
 
   "show_completions_on_input": true,
-  "completions":{
+  "completions": {
     "words": "enabled",
     "words_min_length": 2
   },
+
+  "diagnostics": {
+    "inline": {
+      "enabled": true
+    }
+  },
+
+  "auto_install_extensions": {
+    "terraform": true,
+    "lua": true
+  }
 }
