@@ -7,3 +7,6 @@ README.md
 
 .config/hypr/monitors.conf
 .config/hypr/monitors.lua
+
+.config/zed/conversation
+.config/zed/prompts
