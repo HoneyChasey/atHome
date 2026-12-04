@@ -9,6 +9,7 @@ packages:
       - lazygit
       - tldr
       - nvim
+      - tinymist
   arch:
     pacman:
       - nwg-displays
@@ -66,6 +67,7 @@ packages:
       - torbrowser-launcher
       - ttf-lilex-nerd
       - zed
+      - tinymist
     services:
       enable:
         - tlp.service
