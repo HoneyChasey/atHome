@@ -10,6 +10,23 @@ packages:
       - tldr
       - nvim
       - tinymist
+    casks: 
+      - bitwarden
+      - zed
+      - ente-auth
+      - android-platform-tools
+      - basictex
+      - chiaki
+      - streetpea/streetpea/chiaki-ng
+      - chromium
+      - librewolf
+      - macfuse
+      - mounty
+      - netbirdio/tap/netbird-ui
+      - skim
+      - thaw
+      - tinycast
+      - xquartz
   arch:
     pacman:
       - nwg-displays
