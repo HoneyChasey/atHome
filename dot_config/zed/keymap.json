@@ -8,7 +8,7 @@
 
 [
   {
-    "context": "Dock || Terminal || (Editor && vim_mode == normal)",
+    "context": "Dock || Terminal || (Editor && vim_mode == normal) || Workspace",
     "bindings": {
       "ctrl-h": "workspace::ActivatePaneLeft",
       "ctrl-j": "workspace::ActivatePaneDown",
@@ -28,7 +28,8 @@
       "space /": "pane::DeploySearch",
       "space f": "file_finder::Toggle",
       "space g d": "editor::GoToDefinition"
-    }
+    },
+
   },
 
   // Lazygit integration. The task itself is defined in tasks.json.

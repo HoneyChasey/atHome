@@ -10,13 +10,12 @@ packages:
       - tldr
       - nvim
       - tinymist
-    casks: 
+    casks:
       - bitwarden
       - zed
       - ente-auth
       - android-platform-tools
       - basictex
-      - chiaki
       - streetpea/streetpea/chiaki-ng
       - chromium
       - librewolf
