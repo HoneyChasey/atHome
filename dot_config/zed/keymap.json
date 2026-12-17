@@ -32,6 +32,14 @@
 
   },
 
+  {
+    "context": "Editor && showing_completions",
+    "bindings": {
+      "tab": "editor::ContextMenuNext",
+      "shift-tab": "editor::ContextMenuPrevious"
+    }
+  },
+
   // Lazygit integration. The task itself is defined in tasks.json.
   {
     "context": "Editor && vim_mode == normal && vim_operator == none && !VimWaiting",
