@@ -14,9 +14,15 @@
       "ctrl-j": "workspace::ActivatePaneDown",
       "ctrl-k": "workspace::ActivatePaneUp",
       "ctrl-l": "workspace::ActivatePaneRight",
-      ";": "command_palette::Toggle"
     }
   },
+  {
+    "context": "Dock || Terminal || (Editor && vim_mode == normal)",
+    "bindings": {
+      ";": "command_palette::Toggle"
+    },
+  },
+
   {
     "context": "Editor && vim_mode == normal",
     "bindings": {
